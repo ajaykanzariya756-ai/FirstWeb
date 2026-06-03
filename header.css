@@ -65,7 +65,7 @@
     background-color: #b3bbff;
     display: flex;
     justify-content: space-evenly;
-    margin: 50px;
+    margin-top: 50px;
     flex-wrap: wrap;
 }
 .foot{

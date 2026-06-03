@@ -1,0 +1,28 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.loginform{
+    height: 80vh;
+    width: 60%;
+    /* border: border_width border_style border_color */
+    border: 5px solid rgb(4, 0, 62);
+    /* margin: top_bottom lesft_right */
+    margin: 10vh auto;
+    display: flex;
+}
+.inner{
+    height: 79vh;
+    width: 50%;
+    border: 2px solid rgb(96, 68, 255); 
+}
+.in1{
+    background-color: rgb(167, 161, 230);
+}
+.form{
+    margin: 20px;
+}
+.dv{
+    
+}
